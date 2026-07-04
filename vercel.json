@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/test-website.js": { "maxDuration": 60 },
+    "api/test-api.js": { "maxDuration": 60 },
+    "api/test-app.js": { "maxDuration": 60 },
+    "api/test-app-status.js": { "maxDuration": 30 }
+  }
+}

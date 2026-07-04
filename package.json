@@ -1,0 +1,18 @@
+{
+  "name": "droptest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Drop an APK, website URL, or API collection — get an automated test report back.",
+  "dependencies": {
+    "playwright-core": "^1.48.0",
+    "@sparticuz/chromium": "^123.0.1",
+    "axios": "^1.7.7",
+    "googleapis": "^144.0.0",
+    "@google-cloud/storage": "^7.13.0",
+    "formidable": "^3.5.1"
+  },
+  "overrides": {
+    "string-width-cjs": "5.1.1",
+    "string-width": "8.2.1"
+  }
+}
